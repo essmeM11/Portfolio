@@ -83,6 +83,77 @@
       }
       .service-deliverables li::before { content: "→ "; color: var(--amber); }
 
+      /* Pricing / quick-turn offer */
+      .pricing-section { padding: 56px 0; border-bottom: 1px solid var(--line); }
+      .pricing-section .eyebrow {
+        font-family: var(--font-mono);
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--teal);
+        margin: 0 0 8px;
+      }
+      .pricing-section h3 { font-family: var(--font-display); font-size: 26px; margin: 0 0 8px; }
+      .pricing-section > p.lede-sm { color: var(--ink-soft); margin: 0 0 36px; max-width: 620px; }
+
+      .pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      .price-card {
+        background: var(--paper-raised);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 28px;
+        display: flex;
+        flex-direction: column;
+        transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+      }
+      .price-card:hover { border-color: var(--amber); box-shadow: 0 4px 24px rgba(0,0,0,0.06); transform: translateY(-2px); }
+      .price-card.featured { border-color: var(--amber); box-shadow: 0 6px 28px rgba(217,142,63,0.12); position: relative; }
+      .price-card.featured::before {
+        content: "MOST POPULAR";
+        position: absolute;
+        top: -11px; left: 24px;
+        background: var(--amber);
+        color: var(--paper-raised);
+        font-family: var(--font-mono);
+        font-size: 10px;
+        letter-spacing: 0.06em;
+        padding: 3px 10px;
+        border-radius: 3px;
+      }
+      .price-tier-name { font-family: var(--font-mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-soft); margin-bottom: 10px; }
+      .price-amount { font-family: var(--font-display); font-size: 34px; font-weight: 600; color: var(--ink); margin-bottom: 4px; }
+      .price-amount span { font-family: var(--font-body); font-size: 14px; font-weight: 400; color: var(--ink-soft); }
+      .price-delivery { font-size: 13px; color: var(--amber-deep); font-weight: 600; margin-bottom: 18px; }
+      .price-features { list-style: none; padding: 0; margin: 0 0 24px; flex-grow: 1; }
+      .price-features li {
+        font-size: 13.5px;
+        color: var(--ink-soft);
+        padding: 7px 0;
+        border-top: 1px dashed var(--line);
+        display: flex;
+        gap: 8px;
+      }
+      .price-features li:first-child { border-top: none; }
+      .price-features li::before { content: "✓"; color: var(--teal); font-weight: 700; flex-shrink: 0; }
+      .price-card .btn { width: 100%; text-align: center; justify-content: center; }
+
+      .pricing-note {
+        margin-top: 28px;
+        padding: 16px 20px;
+        background: var(--teal-soft);
+        border-radius: 6px;
+        font-size: 13.5px;
+        color: var(--ink);
+        display: flex;
+        gap: 10px;
+        align-items: baseline;
+      }
+      .pricing-note strong { color: var(--teal); }
+
+      @media (max-width: 640px) {
+        .pricing-grid { grid-template-columns: 1fr; }
+      }
+
       /* Why me */
       .why-section { padding: 56px 0; border-bottom: 1px solid var(--line); }
       .why-section h3 { font-family: var(--font-display); font-size: 26px; margin: 0 0 28px; }
@@ -219,6 +290,58 @@
               <li>Real users, real feedback</li>
             </ul>
           </div>
+        </div>
+      </section>
+
+      <!-- PRICING / QUICK-TURN OFFER -->
+      <section class="pricing-section">
+        <p class="eyebrow">Fast-turnaround offer</p>
+        <h3>I don't just deliver charts — I deliver 3 decisions you can act on.</h3>
+        <p class="lede-sm">Send me your raw spreadsheet (sales, HR, stock, finance — any domain). I clean it, build a clear Power BI/Excel dashboard, and hand you 3 concrete recommendations written in plain English. No jargon, no 40-tab report — just what to do next.</p>
+
+        <div class="pricing-grid">
+          <div class="price-card">
+            <div class="price-tier-name">Starter</div>
+            <div class="price-amount">€45</div>
+            <div class="price-delivery">Delivered in 48h</div>
+            <ul class="price-features">
+              <li>1 spreadsheet, cleaned</li>
+              <li>3 key visuals</li>
+              <li>1 written recommendation</li>
+            </ul>
+            <a href="contact.html" class="btn btn-ghost">Get started →</a>
+          </div>
+
+          <div class="price-card featured">
+            <div class="price-tier-name">Standard</div>
+            <div class="price-amount">€110<span> avg.</span></div>
+            <div class="price-delivery">Delivered in 3 days</div>
+            <ul class="price-features">
+              <li>Up to 3 linked spreadsheets</li>
+              <li>5–6 visuals with cross-filters</li>
+              <li>3 written recommendations</li>
+              <li>1-page update guide (PDF)</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary">Get started →</a>
+          </div>
+
+          <div class="price-card">
+            <div class="price-tier-name">Premium</div>
+            <div class="price-amount">€220<span> avg.</span></div>
+            <div class="price-delivery">Delivered in 5 days</div>
+            <ul class="price-features">
+              <li>Full dashboard build</li>
+              <li>One-click data refresh setup</li>
+              <li>3 written recommendations</li>
+              <li>15-min walkthrough call</li>
+            </ul>
+            <a href="contact.html" class="btn btn-ghost">Get started →</a>
+          </div>
+        </div>
+
+        <div class="pricing-note">
+          <span>💡</span>
+          <p style="margin:0;"><strong>Why this is different:</strong> most freelance dashboards stop at pretty charts. Every delivery here comes with a short, plain-English breakdown of what the numbers actually mean for your next decision.</p>
         </div>
       </section>
 

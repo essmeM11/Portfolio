@@ -17,24 +17,28 @@
   <header>
     <div class="brand-row">
       <h1>Projects</h1>
-      <div class="identity-tags">DATA ANALYST <span class="sep">×</span> APP CREATOR</div>
+      <div class="identity-tags" id="identityTag">DATA ANALYST <span class="sep">×</span> APP CREATOR</div>
     </div>
     <nav class="menu">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="projects.html" class="active">Projects</a>
-      <a href="contact.html">Contact</a>
+      <a href="index.html" id="navHome">Home</a>
+      <a href="about.html" id="navAbout">About</a>
+      <a href="projects.html" class="active" id="navProjects">Projects</a>
+      <a href="contact.html" id="navContact">Contact</a>
+      <div class="lang-toggle">
+        <button id="langEn" class="active" onclick="setLang('en')">EN</button>
+        <button id="langFr" onclick="setLang('fr')">FR</button>
+      </div>
     </nav>
   </header>
 
   <main>
     <section class="projects-header">
-      <h2>Featured Projects</h2>
-      <p>Dashboards that uncover insights, and an app that puts them to work.</p>
+      <h2 id="projH2">Featured Projects</h2>
+      <p id="projLede">Dashboards that uncover insights, and an app that puts them to work.</p>
       <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="app">App Development</button>
-        <button class="filter-btn" data-filter="data">Data Analysis</button>
+        <button class="filter-btn active" data-filter="all" id="filterAll">All</button>
+        <button class="filter-btn" data-filter="app" id="filterApp">App Development</button>
+        <button class="filter-btn" data-filter="data" id="filterData">Data Analysis</button>
       </div>
     </section>
 
@@ -43,24 +47,24 @@
       <!-- THINKBEFORE -->
       <div class="project-card" data-category="app">
         <div class="card-tags">
-          <span class="tag tag-app">App Development</span>
-          <span class="tag" style="background:#e8f5e9;color:#2e7d32;">Live</span>
+          <span class="tag tag-app" id="p1tag1">App Development</span>
+          <span class="tag" style="background:#e8f5e9;color:#2e7d32;" id="p1tag2">Live</span>
         </div>
-        <h3>📱 ThinkBefore — Spend with intention</h3>
-        <p>A web app that fights impulse buying by converting any price into the number of work hours it actually costs you. Enter a price and your monthly income, and ThinkBefore shows the real cost in time — turning a quick purchase into a conscious decision.
+        <h3 id="p1h">📱 ThinkBefore — Spend with intention</h3>
+        <p id="p1p">A web app that fights impulse buying by converting any price into the number of work hours it actually costs you. Enter a price and your monthly income, and ThinkBefore shows the real cost in time — turning a quick purchase into a conscious decision.
 
 Built and shipped end-to-end: pricing tiers, a 48h wishlist to let urges fade, monthly spending charts, a goal tracker, CSV export, and a companion Chrome extension that surfaces the calculator while shopping online. Launched on Product Hunt and the Chrome Web Store.</p>
         <div class="card-links">
-          <a href="https://thinkbefore.web.app" target="_blank">🌐 Try the app →</a>
-          <a href="https://chromewebstore.google.com/detail/thinkbefore" target="_blank">🔌 Chrome extension →</a>
+          <a href="https://thinkbefore.web.app" target="_blank" id="p1l1">🌐 Try the app →</a>
+          <a href="https://chromewebstore.google.com/detail/thinkbefore" target="_blank" id="p1l2">🔌 Chrome extension →</a>
         </div>
       </div>
 
       <!-- APPLE REVENUE -->
       <div class="project-card" data-category="data">
-        <div class="card-tags"><span class="tag tag-data">Data Analysis</span><span class="tag" style="background:#e3f2fd;color:#1565c0;">Power BI</span></div>
-        <h3>📊 Power BI — Apple's Revenue Dashboard</h3>
-        <p>Collected Apple's revenue dataset from bullfincher.io, cleaned and transformed it for consistency across regions and fiscal years, then designed an interactive dashboard visualising revenue distribution across the Americas, Europe, Greater China, Japan and Asia-Pacific for 2022–2024.
+        <div class="card-tags"><span class="tag tag-data" id="p2tag1">Data Analysis</span><span class="tag" style="background:#e3f2fd;color:#1565c0;" id="p2tag2">Power BI</span></div>
+        <h3 id="p2h">📊 Power BI — Apple's Revenue Dashboard</h3>
+        <p id="p2p">Collected Apple's revenue dataset from bullfincher.io, cleaned and transformed it for consistency across regions and fiscal years, then designed an interactive dashboard visualising revenue distribution across the Americas, Europe, Greater China, Japan and Asia-Pacific for 2022–2024.
 
 Key findings: the Americas remain the largest market but show slight decline; Europe shows steady growth; Greater China shows a consistent decrease — leading to recommendations on marketing investment reallocation and regional growth forecasting.</p>
         <div class="project-images">
@@ -68,29 +72,29 @@ Key findings: the Americas remain the largest market but show slight decline; Eu
           <img src="apple maps.png" alt="Apple revenue map" class="project-image" />
         </div>
         <div class="card-links">
-          <a href="apple_dashboard.png" target="_blank">View dashboard →</a>
-          <a href="apple maps.png" target="_blank">View map →</a>
+          <a href="apple_dashboard.png" target="_blank" id="p2l1">View dashboard →</a>
+          <a href="apple maps.png" target="_blank" id="p2l2">View map →</a>
         </div>
       </div>
 
       <!-- DRINKS DASHBOARD -->
       <div class="project-card" data-category="data">
-        <div class="card-tags"><span class="tag tag-data">Data Analysis</span><span class="tag" style="background:#e3f2fd;color:#1565c0;">Power BI</span></div>
-        <h3>📊 Power BI — Business Performance Dashboard</h3>
-        <p>An interactive dashboard analysing product performance by flavour in the UK market, highlighting units sold, gross revenue and unit cost through clear, strategic visualisations. Designed to help a sales team identify top-performing SKUs and underperforming lines — turning complex sales data into actionable business decisions.</p>
+        <div class="card-tags"><span class="tag tag-data" id="p3tag1">Data Analysis</span><span class="tag" style="background:#e3f2fd;color:#1565c0;" id="p3tag2">Power BI</span></div>
+        <h3 id="p3h">📊 Power BI — Business Performance Dashboard</h3>
+        <p id="p3p">An interactive dashboard analysing product performance by flavour in the UK market, highlighting units sold, gross revenue and unit cost through clear, strategic visualisations. Designed to help a sales team identify top-performing SKUs and underperforming lines — turning complex sales data into actionable business decisions.</p>
         <div class="project-images">
           <img src="dashboard_drinks.png3.png" alt="Business Performance Dashboard" class="project-image" />
         </div>
         <div class="card-links">
-          <a href="dashboard_drinks.png3.png" target="_blank">View dashboard →</a>
+          <a href="dashboard_drinks.png3.png" target="_blank" id="p3l1">View dashboard →</a>
         </div>
       </div>
 
       <!-- BATTERY INVENTORY -->
       <div class="project-card" data-category="data">
-        <div class="card-tags"><span class="tag tag-data">Data Analysis</span><span class="tag" style="background:#e3f2fd;color:#1565c0;">Power BI</span></div>
-        <h3>📊 Battery Inventory Dashboard</h3>
-        <p>An inventory dashboard visualising battery sales and stock levels in real time: total sales, available stock, quantity sold, and number of models tracked. Includes a pie chart of sales distribution by model (AA, C, D, 9V), and two line charts of monthly sales trends — overall and broken down by model — to help stock managers plan replenishment accurately.</p>
+        <div class="card-tags"><span class="tag tag-data" id="p4tag1">Data Analysis</span><span class="tag" style="background:#e3f2fd;color:#1565c0;" id="p4tag2">Power BI</span></div>
+        <h3 id="p4h">📊 Battery Inventory Dashboard</h3>
+        <p id="p4p">An inventory dashboard visualising battery sales and stock levels in real time: total sales, available stock, quantity sold, and number of models tracked. Includes a pie chart of sales distribution by model (AA, C, D, 9V), and two line charts of monthly sales trends — overall and broken down by model — to help stock managers plan replenishment accurately.</p>
         <div class="project-images">
           <img src="visualisation1.png" alt="Battery Inventory Dashboard" class="project-image" />
         </div>
@@ -98,9 +102,9 @@ Key findings: the Americas remain the largest market but show slight decline; Eu
 
       <!-- PYTHON -->
       <div class="project-card" data-category="data">
-        <div class="card-tags"><span class="tag tag-data">Data Analysis</span><span class="tag" style="background:#fce4ec;color:#880e4f;">Python</span></div>
-        <h3>🐍 Python — Predictive Analytics</h3>
-        <p>End-to-end predictive analytics project in Python: loaded and explored a real dataset, handled missing values and outliers, applied supervised learning algorithms (including regression and classification), then evaluated model performance with accuracy scores and confusion matrices.
+        <div class="card-tags"><span class="tag tag-data" id="p5tag1">Data Analysis</span><span class="tag" style="background:#fce4ec;color:#880e4f;" id="p5tag2">Python</span></div>
+        <h3 id="p5h">🐍 Python — Predictive Analytics</h3>
+        <p id="p5p">End-to-end predictive analytics project in Python: loaded and explored a real dataset, handled missing values and outliers, applied supervised learning algorithms (including regression and classification), then evaluated model performance with accuracy scores and confusion matrices.
 
 Goal: demonstrate the full data science pipeline — from raw data to a model that makes reliable predictions — using pandas, scikit-learn and matplotlib.</p>
         <div class="project-images">
@@ -112,28 +116,42 @@ Goal: demonstrate the full data science pipeline — from raw data to a model th
         </div>
       </div>
 
+      <!-- POWER BI THEME GENERATOR -->
+      <div class="project-card" data-category="app">
+        <div class="card-tags">
+          <span class="tag tag-app">App Development</span>
+          <span class="tag" style="background:#e3f2fd;color:#1565c0;">Power BI</span>
+          <span class="tag" style="background:#e8f5e9;color:#2e7d32;" id="p8tag3">Live tool</span>
+        </div>
+        <h3 id="p8h">🎨 Power BI Theme Generator</h3>
+        <p id="p8p">A free browser-based tool that turns 3 brand colors into a ready-to-import Power BI <code>theme.json</code> — full 8-color palette, good/neutral/bad indicators, live chart preview. Built for BI consultants who reconfigure the same colors for every new client. No install, no signup, instant download.</p>
+        <div class="card-links">
+          <a href="powerbi-theme-generator.html" target="_blank" id="p8l1">🌐 Try the tool →</a>
+        </div>
+      </div>
+
       <!-- SQL -->
       <div class="project-card" data-category="data">
-        <div class="card-tags"><span class="tag tag-data">Data Analysis</span><span class="tag" style="background:#f3e5f5;color:#6a1b9a;">SQL</span></div>
-        <h3>🗄️ SQL — StudentRecords Database</h3>
-        <p>Designed and built a relational database simulating a real-world academic management system. Includes a Student table (ID, name, address, age, gender, location) and a Course table, linked with primary and foreign key relationships.
+        <div class="card-tags"><span class="tag tag-data" id="p6tag1">Data Analysis</span><span class="tag" style="background:#f3e5f5;color:#6a1b9a;" id="p6tag2">SQL</span></div>
+        <h3 id="p6h">🗄️ SQL — StudentRecords Database</h3>
+        <p id="p6p">Designed and built a relational database simulating a real-world academic management system. Includes a Student table (ID, name, address, age, gender, location) and a Course table, linked with primary and foreign key relationships.
 
 Demonstrates: schema design, data integrity constraints, SQL scripting and troubleshooting. Next phase: normalising the schema to 3NF, writing complex JOIN and aggregate queries, and connecting the database to a Power BI report for live academic reporting.</p>
         <div class="project-images">
           <img src="SQL.png" alt="SQL StudentRecords project" class="project-image" />
         </div>
         <div class="card-links">
-          <a href="https://github.com/essmem11" target="_blank">View on GitHub →</a>
+          <a href="https://github.com/essmem11" target="_blank" id="p6l1">View on GitHub →</a>
         </div>
       </div>
 
       <!-- PORTFOLIO -->
       <div class="project-card" data-category="app">
-        <div class="card-tags"><span class="tag tag-app">App Development</span></div>
-        <h3>🌐 This portfolio</h3>
-        <p>Designed and hand-coded in HTML/CSS — no templates, no frameworks. Built around a dual identity (Data Analyst × App Creator) with a filterable project grid, a freelance services section, Open Graph social previews, and a fully responsive layout. Hosted on GitHub Pages.</p>
+        <div class="card-tags"><span class="tag tag-app" id="p7tag1">App Development</span></div>
+        <h3 id="p7h">🌐 This portfolio</h3>
+        <p id="p7p">Designed and hand-coded in HTML/CSS — no templates, no frameworks. Built around a dual identity (Data Analyst × App Creator) with a filterable project grid, a freelance services section, Open Graph social previews, and a fully responsive layout. Hosted on GitHub Pages.</p>
         <div class="card-links">
-          <a href="https://github.com/essmem11/Portfolio" target="_blank">View source on GitHub →</a>
+          <a href="https://github.com/essmem11/Portfolio" target="_blank" id="p7l1">View source on GitHub →</a>
         </div>
       </div>
 
@@ -141,7 +159,7 @@ Demonstrates: schema design, data integrity constraints, SQL scripting and troub
   </main>
 
   <footer>
-    <p>&copy; 2025 Essme El Hadjam</p>
+    <p id="footerText" data-variant="short">&copy; 2025 Essme El Hadjam</p>
   </footer>
 
   <script>
@@ -162,5 +180,6 @@ Demonstrates: schema design, data integrity constraints, SQL scripting and troub
       });
     });
   </script>
+    <script src="i18n.js"></script>
 </body>
 </html>

@@ -215,13 +215,17 @@
     <header>
         <div class="brand-row">
             <h1>About</h1>
-            <div class="identity-tags">DATA ANALYST <span class="sep">×</span> APP CREATOR</div>
+            <div class="identity-tags" id="identityTag">DATA ANALYST <span class="sep">×</span> APP CREATOR</div>
         </div>
         <nav class="menu">
-            <a href="index.html">Home</a>
-            <a href="about.html" class="active">About</a>
-            <a href="projects.html">Projects</a>
-            <a href="contact.html">Contact</a>
+            <a href="index.html" id="navHome">Home</a>
+            <a href="about.html" class="active" id="navAbout">About</a>
+            <a href="projects.html" id="navProjects">Projects</a>
+            <a href="contact.html" id="navContact">Contact</a>
+            <div class="lang-toggle">
+              <button id="langEn" class="active" onclick="setLang('en')">EN</button>
+              <button id="langFr" onclick="setLang('fr')">FR</button>
+            </div>
         </nav>
     </header>
 
@@ -231,63 +235,63 @@
       <section class="about-hero">
         <img src="profilphoto.png" alt="Essme El Hadjam">
         <div>
-          <h2>I analyse data.<br>I build apps.<br><em>I do both for your business.</em></h2>
-          <p>I'm Essme — a freelance Data Analyst and App Creator based in Manchester. I help businesses and solo founders make sense of their data and ship digital products that actually work. My edge? I understand both sides: the numbers and the user.</p>
-          <a href="contact.html" class="btn btn-primary">Work with me →</a>
+          <h2 id="aboutH2">I analyse data.<br>I build apps.<br><em>I do both for your business.</em></h2>
+          <p id="aboutLede">I'm Essme — a freelance Data Analyst and App Creator based in Manchester. I help businesses and solo founders make sense of their data and ship digital products that actually work. My edge? I understand both sides: the numbers and the user.</p>
+          <a href="contact.html" class="btn btn-primary" id="aboutCta">Work with me →</a>
         </div>
       </section>
 
       <!-- SERVICES -->
       <section class="services-section">
-        <h3>What I can build for you</h3>
-        <p>Two specialities, one freelancer — less briefing, more delivery.</p>
+        <h3 id="svcH3b">What I can build for you</h3>
+        <p id="svcLedeB">Two specialities, one freelancer — less briefing, more delivery.</p>
 
         <div class="services-grid">
           <div class="service-card">
             <div class="service-icon">📊</div>
-            <h4>Data Analysis & Dashboards</h4>
-            <p>I turn your raw data into clear, interactive dashboards that help you make faster, smarter decisions. No more spreadsheet chaos.</p>
+            <h4 id="svc1h">Data Analysis &amp; Dashboards</h4>
+            <p id="svc1pb">I turn your raw data into clear, interactive dashboards that help you make faster, smarter decisions. No more spreadsheet chaos.</p>
             <ul class="service-deliverables">
-              <li>Power BI interactive dashboards</li>
-              <li>SQL data modelling & cleaning</li>
-              <li>Python data analysis & reporting</li>
-              <li>Business KPI tracking</li>
-              <li>Presentation-ready insights</li>
+              <li id="svc1li1">Power BI interactive dashboards</li>
+              <li id="svc1li2">SQL data modelling &amp; cleaning</li>
+              <li id="svc1li3">Python data analysis &amp; reporting</li>
+              <li id="svc1li4">Business KPI tracking</li>
+              <li id="svc1li5">Presentation-ready insights</li>
             </ul>
           </div>
 
           <div class="service-card">
             <div class="service-icon">📱</div>
-            <h4>Custom App Development</h4>
-            <p>I design and build web apps tailored to your specific need — from MVP to a live, shipped product that real users can open today.</p>
+            <h4 id="svc2h">Custom App Development</h4>
+            <p id="svc2pb">I design and build web apps tailored to your specific need — from MVP to a live, shipped product that real users can open today.</p>
             <ul class="service-deliverables">
-              <li>Web app — idea to launch</li>
-              <li>Flutter mobile apps</li>
-              <li>Chrome extensions</li>
-              <li>UX-first product design</li>
-              <li>Product Hunt launch support</li>
+              <li id="svc2li1">Web app — idea to launch</li>
+              <li id="svc2li2">Flutter mobile apps</li>
+              <li id="svc2li3">Chrome extensions</li>
+              <li id="svc2li4">UX-first product design</li>
+              <li id="svc2li5">Product Hunt launch support</li>
             </ul>
           </div>
 
           <div class="service-card">
             <div class="service-icon">🔗</div>
-            <h4>Data × App — Combined</h4>
-            <p>Need both? I can analyse your data and build the tool that uses it — a dashboard inside your app, an automated report, or a data-driven product feature.</p>
+            <h4 id="svc3h">Data × App — Combined</h4>
+            <p id="svc3pb">Need both? I can analyse your data and build the tool that uses it — a dashboard inside your app, an automated report, or a data-driven product feature.</p>
             <ul class="service-deliverables">
-              <li>Data-driven app features</li>
-              <li>Automated reporting tools</li>
-              <li>Analytics integration</li>
+              <li id="svc3li1">Data-driven app features</li>
+              <li id="svc3li2">Automated reporting tools</li>
+              <li id="svc3li3">Analytics integration</li>
             </ul>
           </div>
 
           <div class="service-card">
             <div class="service-icon">🚀</div>
-            <h4>MVP — Fast & Focused</h4>
-            <p>Got an idea but no budget for a big agency? I build lean, focused MVPs that validate your concept quickly and cleanly.</p>
+            <h4 id="svc4h">MVP — Fast &amp; Focused</h4>
+            <p id="svc4pb">Got an idea but no budget for a big agency? I build lean, focused MVPs that validate your concept quickly and cleanly.</p>
             <ul class="service-deliverables">
-              <li>Scoped to what matters first</li>
-              <li>Shipped in weeks, not months</li>
-              <li>Real users, real feedback</li>
+              <li id="svc4li1">Scoped to what matters first</li>
+              <li id="svc4li2">Shipped in weeks, not months</li>
+              <li id="svc4li3">Real users, real feedback</li>
             </ul>
           </div>
         </div>
@@ -295,99 +299,100 @@
 
       <!-- PRICING / QUICK-TURN OFFER -->
       <section class="pricing-section">
-        <p class="eyebrow">Fast-turnaround offer</p>
-        <h3>I don't just deliver charts — I deliver 3 decisions you can act on.</h3>
-        <p class="lede-sm">Send me your raw spreadsheet (sales, HR, stock, finance — any domain). I clean it, build a clear Power BI/Excel dashboard, and hand you 3 concrete recommendations written in plain English. No jargon, no 40-tab report — just what to do next.</p>
+        <p class="eyebrow" id="priceEyebrow">Fast-turnaround offer</p>
+        <h3 id="priceH3">I don't just deliver charts — I deliver 3 decisions you can act on.</h3>
+        <p class="lede-sm" id="priceLede">Send me your raw spreadsheet (sales, HR, stock, finance — any domain). I clean it, build a clear Power BI/Excel dashboard, and hand you 3 concrete recommendations written in plain English. No jargon, no 40-tab report — just what to do next.</p>
 
         <div class="pricing-grid">
           <div class="price-card">
-            <div class="price-tier-name">Starter</div>
+            <div class="price-tier-name" id="tierN1">Starter</div>
             <div class="price-amount">€45</div>
-            <div class="price-delivery">Delivered in 48h</div>
+            <div class="price-delivery" id="tierD1">Delivered in 48h</div>
             <ul class="price-features">
-              <li>1 spreadsheet, cleaned</li>
-              <li>3 key visuals</li>
-              <li>1 written recommendation</li>
+              <li id="t1f1">1 spreadsheet, cleaned</li>
+              <li id="t1f2">3 key visuals</li>
+              <li id="t1f3">1 written recommendation</li>
             </ul>
-            <a href="contact.html" class="btn btn-ghost">Get started →</a>
+            <a href="contact.html" class="btn btn-ghost" id="getStarted1">Get started →</a>
           </div>
 
           <div class="price-card featured">
-            <div class="price-tier-name">Standard</div>
-            <div class="price-amount">€110<span> avg.</span></div>
-            <div class="price-delivery">Delivered in 3 days</div>
+            <div class="price-tier-name" id="tierN2">Standard</div>
+            <div class="price-amount">€110<span id="avgLabel1"> avg.</span></div>
+            <div class="price-delivery" id="tierD2">Delivered in 3 days</div>
             <ul class="price-features">
-              <li>Up to 3 linked spreadsheets</li>
-              <li>5–6 visuals with cross-filters</li>
-              <li>3 written recommendations</li>
-              <li>1-page update guide (PDF)</li>
+              <li id="t2f1">Up to 3 linked spreadsheets</li>
+              <li id="t2f2">5–6 visuals with cross-filters</li>
+              <li id="t2f3">3 written recommendations</li>
+              <li id="t2f4">1-page update guide (PDF)</li>
             </ul>
-            <a href="contact.html" class="btn btn-primary">Get started →</a>
+            <a href="contact.html" class="btn btn-primary" id="getStarted2">Get started →</a>
           </div>
 
           <div class="price-card">
-            <div class="price-tier-name">Premium</div>
-            <div class="price-amount">€220<span> avg.</span></div>
-            <div class="price-delivery">Delivered in 5 days</div>
+            <div class="price-tier-name" id="tierN3">Premium</div>
+            <div class="price-amount">€220<span id="avgLabel2"> avg.</span></div>
+            <div class="price-delivery" id="tierD3">Delivered in 5 days</div>
             <ul class="price-features">
-              <li>Full dashboard build</li>
-              <li>One-click data refresh setup</li>
-              <li>3 written recommendations</li>
-              <li>15-min walkthrough call</li>
+              <li id="t3f1">Full dashboard build</li>
+              <li id="t3f2">One-click data refresh setup</li>
+              <li id="t3f3">3 written recommendations</li>
+              <li id="t3f4">15-min walkthrough call</li>
             </ul>
-            <a href="contact.html" class="btn btn-ghost">Get started →</a>
+            <a href="contact.html" class="btn btn-ghost" id="getStarted3">Get started →</a>
           </div>
         </div>
 
         <div class="pricing-note">
           <span>💡</span>
-          <p style="margin:0;"><strong>Why this is different:</strong> most freelance dashboards stop at pretty charts. Every delivery here comes with a short, plain-English breakdown of what the numbers actually mean for your next decision.</p>
+          <p style="margin:0;" id="priceNote"><strong>Why this is different:</strong> most freelance dashboards stop at pretty charts. Every delivery here comes with a short, plain-English breakdown of what the numbers actually mean for your next decision.</p>
         </div>
       </section>
 
       <!-- WHY ME -->
       <section class="why-section">
-        <h3>Why work with me?</h3>
+        <h3 id="whyH3">Why work with me?</h3>
         <div class="why-grid">
           <div class="why-card">
-            <strong>Analyst brain, builder hands</strong>
-            <p>I don't just report findings — I can build the product that acts on them. Rare combination, real advantage for your project.</p>
+            <strong id="whyT1">Analyst brain, builder hands</strong>
+            <p id="whyP1">I don't just report findings — I can build the product that acts on them. Rare combination, real advantage for your project.</p>
           </div>
           <div class="why-card">
-            <strong>Proof of concept, live</strong>
-            <p>ThinkBefore is a live app, on the Chrome Web Store, launched on Product Hunt. I ship things. Not just mockups.</p>
+            <strong id="whyT2">Proof of concept, live</strong>
+            <p id="whyP2">ThinkBefore is a live app, on the Chrome Web Store, launched on Product Hunt. I ship things. Not just mockups.</p>
           </div>
           <div class="why-card">
-            <strong>Solo = fast & direct</strong>
-            <p>No account manager, no handover delays. You work with me directly from brief to delivery — clear communication, fast turnaround.</p>
+            <strong id="whyT3">Solo = fast &amp; direct</strong>
+            <p id="whyP3">No account manager, no handover delays. You work with me directly from brief to delivery — clear communication, fast turnaround.</p>
           </div>
         </div>
       </section>
 
       <!-- CREDENTIALS -->
       <section class="cred-section">
-        <h3>Background & tools</h3>
+        <h3 id="credH3">Background &amp; tools</h3>
         <div class="credentials">
-          <div class="credential-row"><span class="label">Shipped</span><span>ThinkBefore — live web app + Chrome extension</span></div>
-          <div class="credential-row"><span class="label">Tools</span><span>Power BI · SQL · Python · Flutter · Excel</span></div>
-          <div class="credential-row"><span class="label">Education</span><span>Level 3 Data Analysis · BA Accounting · License Arabic & Hebrew Lit.</span></div>
-          <div class="credential-row"><span class="label">Based in</span><span>Manchester, United Kingdom — available remotely worldwide</span></div>
+          <div class="credential-row"><span class="label" id="credL1">Shipped</span><span id="credV1">ThinkBefore — live web app + Chrome extension</span></div>
+          <div class="credential-row"><span class="label" id="credL2">Tools</span><span id="credV2">Power BI · SQL · Python · Flutter · Excel</span></div>
+          <div class="credential-row"><span class="label" id="credL3">Education</span><span id="credV3">Level 3 Data Analysis · BA Accounting · License Arabic &amp; Hebrew Lit.</span></div>
+          <div class="credential-row"><span class="label" id="credL4">Based in</span><span id="credV4">Manchester, United Kingdom — available remotely worldwide</span></div>
         </div>
       </section>
 
       <!-- CTA BANNER -->
       <div class="cta-banner">
         <div>
-          <h4>Ready to start a project?</h4>
-          <p>Tell me what you need — dashboard, app, or both. I'll get back within 24h.</p>
+          <h4 id="ctaBannerH">Ready to start a project?</h4>
+          <p id="ctaBannerP">Tell me what you need — dashboard, app, or both. I'll get back within 24h.</p>
         </div>
-        <a href="contact.html" class="btn-amber">Get in touch →</a>
+        <a href="contact.html" class="btn-amber" id="ctaBannerBtn">Get in touch →</a>
       </div>
 
     </main>
 
     <footer>
-        <p>&copy; 2025 Essme El Hadjam</p>
+        <p id="footerText" data-variant="short">&copy; 2025 Essme El Hadjam</p>
     </footer>
+    <script src="i18n.js"></script>
 </body>
 </html>

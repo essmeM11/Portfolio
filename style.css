@@ -96,6 +96,34 @@ nav.menu a {
 nav.menu a:hover,
 nav.menu a.active { color: var(--amber); }
 
+.lang-toggle {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  font-family: var(--font-mono);
+}
+.lang-toggle button {
+  background: transparent;
+  border: 1px solid rgba(247,244,236,0.25);
+  color: rgba(247,244,236,0.6);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+.lang-toggle button:first-child { border-radius: 4px 0 0 4px; border-right: none; }
+.lang-toggle button:last-child { border-radius: 0 4px 4px 0; }
+.lang-toggle button.active {
+  background: var(--amber);
+  color: var(--ink);
+  border-color: var(--amber);
+  font-weight: 700;
+}
+.lang-toggle button:not(.active):hover { color: var(--paper); border-color: rgba(247,244,236,0.5); }
+
 /* ============================================
    MAIN / LAYOUT
    ============================================ */

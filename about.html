@@ -150,6 +150,27 @@
       }
       .pricing-note strong { color: var(--teal); }
 
+      .example-box {
+        margin-top: 20px;
+        border: 1px dashed var(--amber);
+        border-radius: 8px;
+        padding: 20px 22px;
+        background: #FAF6EF;
+      }
+      .example-box .example-label {
+        font-family: var(--font-mono);
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--amber-deep, var(--amber));
+        font-weight: 700;
+        margin: 0 0 10px;
+      }
+      .example-box p { margin: 0 0 8px; font-size: 14px; color: var(--ink); line-height: 1.6; }
+      .example-box p:last-child { margin-bottom: 0; }
+      .example-box .example-result { color: var(--ink-soft); font-size: 13.5px; }
+      .example-box .example-result strong { color: var(--ink); }
+
       @media (max-width: 640px) {
         .pricing-grid { grid-template-columns: 1fr; }
       }
@@ -398,6 +419,12 @@
         <div class="pricing-note">
           <span>⚙️</span>
           <p style="margin:0;" id="autoNote"><strong>Good fit if:</strong> you (or your team) copy-paste, reformat, or re-check the same spreadsheet by hand every day or every week. If it's repetitive and rule-based, it can almost always be automated.</p>
+        </div>
+
+        <div class="example-box">
+          <p class="example-label" id="exampleLabel">Concrete example</p>
+          <p id="exampleP1">A small online shop (jewelry, home decor, accessories) exports its orders every week. The file always contains a few test orders and refunds that skew the numbers.</p>
+          <p class="example-result" id="exampleP2"><strong>Result:</strong> those rows are automatically filtered out, a revenue summary by product category is generated, and orders above €150 are isolated in a separate tab to double-check before shipping.</p>
         </div>
       </section>
 

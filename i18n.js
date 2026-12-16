@@ -200,6 +200,13 @@ const translations = {
         fr: 'Un outil gratuit dans le navigateur qui transforme 3 couleurs de marque en un fichier <code>theme.json</code> Power BI prêt à importer — palette de 8 couleurs, indicateurs bon/neutre/mauvais, aperçu live des graphiques. Conçu pour les consultants BI qui reconfigurent les mêmes couleurs à chaque nouveau client. Sans installation, sans inscription, téléchargement instantané.' },
   p8l1: { en: "🌐 Try the tool →", fr: "🌐 Essayer l'outil →" },
 
+  m1tag1: { en: "Educational Content &amp; Digital Products", fr: "Contenus pédagogiques &amp; produits numériques" },
+  m1tag2: { en: "Inclusive learning", fr: "Apprentissage inclusif" },
+  m1h: { en: "📚 Maïeutik — Inclusive Educational Resources", fr: "📚 Maïeutik — Ressources pédagogiques inclusives" },
+  m1p: { en: "Founded Maïeutik, an independent educational project creating learning resources for children with different learning needs, including dyslexic learners. Designed and developed adaptable reading supports, educational games, printable activities and investigation workbooks. Combined educational experience, content design and AI-assisted workflows to create engaging, accessible digital learning materials.", fr: "Création de Maïeutik, un projet pédagogique indépendant consacré à la conception de ressources pour les enfants ayant des besoins d’apprentissage variés, notamment les enfants dyslexiques. Conception de supports de lecture adaptables, de jeux éducatifs, d’activités à imprimer et de cahiers d’enquête. Mise à profit de mon expérience dans l’éducation, de la conception de contenus et d’outils d’IA pour créer des supports numériques accessibles et engageants." },
+  m1l1: { en: "Instagram →", fr: "Instagram →" },
+  m1l2: { en: "Explore Maïeutik →", fr: "Découvrir Maïeutik →" },
+
   // ===== CONTACT =====
   contactH2: { en: "Let's work together", fr: "Travaillons ensemble" },
   contactLede: { en: "Looking for a freelance data analyst, an app developer, or both? Tell me about your project — I'll get back to you within 24 hours.", fr: "Vous cherchez une analyste de données freelance, une développeuse d'apps, ou les deux ? Parlez-moi de votre projet — je vous réponds sous 24 heures." },
